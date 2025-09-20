@@ -1,0 +1,3 @@
+#g++ -fsanitize=leak -g leak.c -o leak
+gcc -fsanitize=address -g  -fno-omit-frame-pointer leak.c -o leak
+./leak

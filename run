@@ -1,0 +1,2 @@
+g++ -fsanitize=address -fno-omit-frame-pointer -g bound.c -o bound
+./bound
